@@ -1,0 +1,6 @@
+{
+  "name": "Calculex — Precision Calculator",
+  "description": "A clean, tactile precision calculator with real-time evaluation, full arithmetic operations, keyboard support, and calculation tape.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
